@@ -11,7 +11,7 @@
 >
 > This repository is an unofficial community-maintained fork containing compatibility fixes intended to keep Aika functional.
 >
-> I originally intended to create a personal fusion of Aika and Graphite through vibe coding, hence the repository name. However, Claude ended up fixing Aika itself, so I decided to share the working version with the community.
+> I originally intended to create a personal fusion of Aika and Graphite through vibe coding, hence the repository name. However, Claude ended up fixing Aika itself, so I decided to share the working version with the community. And in the end I ended up using Claude to fix Aika properly
 >
 > This is not an official release, nor does it replace the original project. The original repository remains:
 > [hatewxb/Aika](https://github.com/hatewxb/Aika).
