@@ -1,5 +1,3 @@
-<div align="center">
-
 <sub>Unofficial fork · Maintained by Bakanji · Based on Aika 0.1.8</sub>
 
 [**Download the Community Fix**](https://github.com/Bakanji/Aika-Graphite/releases/latest)
@@ -22,6 +20,7 @@
 
 ---
 
+<div align="center">
 # Aika
 
 **A warm dark theme for Steam** · [Millennium](https://steambrew.app) · 0.1.8 · by **hatewxb**
