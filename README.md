@@ -1,5 +1,27 @@
 <div align="center">
 
+<sub>Unofficial fork · Maintained by Bakanji · Based on Aika 0.1.8</sub>
+
+[**Download the Community Fix**](https://github.com/Bakanji/Aika-Graphite/releases/latest)
+
+</div>
+
+> [!IMPORTANT]
+> **PLEASE READ: THIS IS NOT MY ORIGINAL PROJECT.**
+>
+> Aika was created by **hatewxb**. All original design, code and development belong to the original author.
+>
+> This repository is an unofficial community-maintained fork containing compatibility fixes intended to keep Aika functional.
+>
+> I originally intended to create a personal fusion of Aika and Graphite through vibe coding, hence the repository name. However, Claude ended up fixing Aika itself, so I decided to share the working version with the community.
+>
+> This is not an official release, nor does it replace the original project. The original repository remains:
+> [hatewxb/Aika](https://github.com/hatewxb/Aika).
+>
+> **Please support the original author and project.**
+
+---
+
 # Aika
 
 **A warm dark theme for Steam** · [Millennium](https://steambrew.app) · 0.1.8 · by **hatewxb**
